@@ -28,6 +28,6 @@
 - **AI agents and tools:** Claude, MCP servers, LangGraph and local models, with a human's okay where it matters
 - **Desktop apps, from the idea to the installer:** design, code, tests and automatic releases
 
-**Contact:** [cortezanthonyr@gmail.com](mailto:cortezanthonyr@gmail.com)
+**Contact:** [endynamoo.astronaut671@simplelogin.com](mailto:endynamoo.astronaut671@simplelogin.com)
 
 More, with demos: **[endynamoo.github.io/poiesis](https://endynamoo.github.io/poiesis/)** · Videos: **[YouTube](https://www.youtube.com/@sudosecretformula)**
