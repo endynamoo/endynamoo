@@ -9,9 +9,10 @@
   <a href="https://github.com/endynamoo/tsushimavr"><img src="assets/genko.gif" width="49%" alt="Genkō: Fallen Tsushima: on a sunny beach the blades light up, and each stroke of the katana dashes to the next enemy in a flash of light"></a>
   <a href="https://github.com/endynamoo/rhapsode"><img src="assets/rhapsode.gif" width="49%" alt="Rhapsode reads a story aloud and lights up each word as it is spoken"></a>
   <a href="https://github.com/endynamoo/opsis"><img src="assets/opsis.gif" width="49%" alt="Opsis turns a book into a film: a scientist in a drawn laboratory, with sparks flying from copper coils"></a>
+  <a href="https://github.com/endynamoo/night-editor"><img src="https://raw.githubusercontent.com/endynamoo/night-editor/main/docs/pictures/night-editor.gif" width="99%" alt="Night Editor: a window shows a video's description before and after, two new links are marked in green, and only a press on Yes sends the change"></a>
 </p>
 
-*Rubicon Eyes and Genkō: Fallen Tsushima, played in VR. Rhapsode reading aloud, and a film Opsis made from a book.*
+*Rubicon Eyes and Genkō: Fallen Tsushima, played in VR. Rhapsode reading aloud, a film Opsis made from a book, and Night Editor asking before Claude changes a video.*
 
 ## What we've built
 
@@ -21,6 +22,7 @@
 | **[Genkō: Fallen Tsushima](https://github.com/endynamoo/tsushimavr)** | A VR-first total conversion with a physical katana, bow and hand-seal jutsu. In beta |
 | **[Rhapsode](https://github.com/endynamoo/rhapsode)** | Reads your books, PDFs and scanned pages aloud and lights up each word. Works offline on Windows, macOS and Linux |
 | **[Opsis](https://github.com/endynamoo/opsis)** | Turns a book into a film. Early days |
+| **[Night Editor](https://github.com/endynamoo/night-editor)** | An MCP server for YouTube: Claude works on your channel, and a window asks you before every change |
 
 **Others about it:** UnflatVR grades both VR mods **B** ([Genkō 86](https://unflatvr.com/game/pcvr/tsushimavr-endynamoo/), [Rubicon Eyes 80](https://unflatvr.com/game/pcvr/rubicon-eyes-endynamoo/)) ·
 [Game Mashups](https://game-mashups.com/blog/rubicon-eyes-ac6-vr-rc1/) · [VR Xtrem](https://www.youtube.com/watch?v=CSdEMPD6a-c)
