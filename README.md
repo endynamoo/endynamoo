@@ -5,9 +5,13 @@
 **🟢 Available for contract work:** whole projects directed end to end with frontier AI, VR, AI agents and desktop apps. [Get in touch](#work-with-me).
 
 <p>
-  <a href="https://github.com/endynamoo/rubiconvr"><img src="https://raw.githubusercontent.com/endynamoo/rubiconvr/main/assets/illegal-entry-boss.gif" width="49%" alt="From the cockpit view of Rubicon Eyes: a flying boss comes in firing, and the green sword sweeps across it"></a>
-  <a href="https://github.com/endynamoo/tsushimavr"><img src="https://raw.githubusercontent.com/endynamoo/tsushimavr/main/assets/standoff-draw-cut.gif" width="49%" alt="In Genkō: Fallen Tsushima the player draws the katana and cuts in one movement"></a>
+  <a href="https://github.com/endynamoo/rubiconvr"><img src="https://raw.githubusercontent.com/endynamoo/rubiconvr/main/assets/illegal-entry-boss.gif" width="49%" alt="Rubicon Eyes: seen from your AC's own head, a flying boss comes in firing, and the green sword sweeps across it"></a>
+  <a href="https://github.com/endynamoo/tsushimavr"><img src="assets/genko.gif" width="49%" alt="Genkō: Fallen Tsushima: on a sunny beach the blades light up, and each stroke of the katana dashes to the next enemy in a flash of light"></a>
+  <a href="https://github.com/endynamoo/rhapsode"><img src="assets/rhapsode.gif" width="49%" alt="Rhapsode reads a story aloud and lights up each word as it is spoken"></a>
+  <a href="https://github.com/endynamoo/opsis"><img src="assets/opsis.gif" width="49%" alt="Opsis turns a book into a film: a scientist in a drawn laboratory, with sparks flying from copper coils"></a>
 </p>
+
+*Rubicon Eyes and Genkō: Fallen Tsushima, played in VR. Rhapsode reading aloud, and a film Opsis made from a book.*
 
 ## What we've built
 
