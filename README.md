@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm endynamoo 👋
 
-<!--
-**endynamoo/endynamoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build the software I wish existed, with Claude as my crew.** VR mods you fight in with your own hands, and AI apps that run on your own PC. Everything here is free and open source.
 
-Here are some ideas to get you started:
+**🟢 Available for contract work:** whole projects directed end to end with frontier AI, VR, AI agents and desktop apps. [Get in touch](#work-with-me).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <a href="https://github.com/endynamoo/rubiconvr"><img src="https://raw.githubusercontent.com/endynamoo/rubiconvr/main/assets/illegal-entry-boss.gif" width="49%" alt="From the cockpit view of Rubicon Eyes: a flying boss comes in firing, and the green sword sweeps across it"></a>
+  <a href="https://github.com/endynamoo/tsushimavr"><img src="https://raw.githubusercontent.com/endynamoo/tsushimavr/main/assets/standoff-draw-cut.gif" width="49%" alt="In Genkō: Fallen Tsushima the player draws the katana and cuts in one movement"></a>
+</p>
+
+## What we've built
+
+| | |
+|---|---|
+| **[Rubicon Eyes](https://github.com/endynamoo/rubiconvr)** | Armored Core 6 in full VR: true stereo 3D, and your own arms aim, reload and swing the sword. The first mission was cleared in the headset on the project's second day |
+| **[Genkō: Fallen Tsushima](https://github.com/endynamoo/tsushimavr)** | A VR-first total conversion with a physical katana, bow and hand-seal jutsu. In beta |
+| **[Rhapsode](https://github.com/endynamoo/rhapsode)** | Reads your books, PDFs and scanned pages aloud and lights up each word. Works offline on Windows, macOS and Linux |
+| **[Opsis](https://github.com/endynamoo/opsis)** | Turns a book into a film. Early days |
+
+**Others about it:** UnflatVR grades both VR mods **B** ([Genkō 86](https://unflatvr.com/game/pcvr/tsushimavr-endynamoo/), [Rubicon Eyes 80](https://unflatvr.com/game/pcvr/rubicon-eyes-endynamoo/)) ·
+[Game Mashups](https://game-mashups.com/blog/rubicon-eyes-ac6-vr-rc1/) · [VR Xtrem](https://www.youtube.com/watch?v=CSdEMPD6a-c)
+
+## Work with me
+
+- **Whole projects, end to end, with frontier AI:** I direct teams of AI agents from the first idea through design, code, tests and security review to the release, and I check what they hand back
+- **VR:** native stereo, motion controls and OpenXR for games and engines that were never made for it (C++, DirectX 12)
+- **AI agents and tools:** Claude, MCP servers, LangGraph and local models, with a human's okay where it matters
+- **Desktop apps, from the idea to the installer:** design, code, tests and automatic releases
+
+**Contact:** [cortezanthonyr@gmail.com](mailto:cortezanthonyr@gmail.com)
+
+More, with demos: **[endynamoo.github.io/poiesis](https://endynamoo.github.io/poiesis/)** · Videos: **[YouTube](https://www.youtube.com/@sudosecretformula)**
