@@ -7,13 +7,13 @@
 <p>
   <a href="https://github.com/endynamoo/rubiconvr"><img src="https://raw.githubusercontent.com/endynamoo/rubiconvr/main/assets/illegal-entry-boss.gif" width="49%" alt="Rubicon Eyes: seen from your AC's own head, a flying boss comes in firing, and the green sword sweeps across it"></a>
   <a href="https://github.com/endynamoo/tsushimavr"><img src="assets/genko.gif" width="49%" alt="Genkō: Fallen Tsushima: on a sunny beach the blades light up, and each stroke of the katana dashes to the next enemy in a flash of light"></a>
-  <a href="https://github.com/endynamoo/tiger-eyes"><img src="https://raw.githubusercontent.com/endynamoo/tiger-eyes/media/vr-stereo.webp" width="99%" alt="Tiger Eyes: the left and the right eye's pictures side by side, with your own two hands on a hand cannon and the Cosmodrome behind them"></a>
+  <a href="https://github.com/endynamoo/tiger-eyes"><img src="https://raw.githubusercontent.com/endynamoo/tiger-eyes/media/vr-action.webp" width="99%" alt="Tiger Eyes: a hand reaches over the shoulder for the sniper rifle and both hands aim it at the Cosmodrome; then a leap, and a fist slams down in blue lightning"></a>
   <a href="https://github.com/endynamoo/rhapsode"><img src="assets/rhapsode.gif" width="49%" alt="Rhapsode reads a story aloud and lights up each word as it is spoken"></a>
   <a href="https://github.com/endynamoo/opsis"><img src="assets/opsis.gif" width="49%" alt="Opsis turns a book into a film: a scientist in a drawn laboratory, with sparks flying from copper coils"></a>
   <a href="https://github.com/endynamoo/night-editor"><img src="https://raw.githubusercontent.com/endynamoo/night-editor/main/docs/pictures/night-editor.gif" width="99%" alt="Night Editor: a window shows a video's description before and after, two new links are marked in green, and only a press on Yes sends the change"></a>
 </p>
 
-*Rubicon Eyes and Genkō: Fallen Tsushima, played in VR, and Tiger Eyes as both eyes see it. Rhapsode reading aloud, a film Opsis made from a book, and Night Editor asking before Claude changes a video.*
+*Rubicon Eyes, Genkō: Fallen Tsushima and Tiger Eyes, played in VR. Rhapsode reading aloud, a film Opsis made from a book, and Night Editor asking before Claude changes a video.*
 
 ## What we've built
 
