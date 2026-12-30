@@ -4,7 +4,7 @@
 
 **🟢 Available for contract work:** whole projects directed end to end with frontier AI, VR, AI agents and desktop apps. [Get in touch](#work-with-me).
 
-[![UnflatVR Developer: endynamoo](https://unflatvr.com/badge/dev/endynamoo.svg)](https://unflatvr.com/dev/endynamoo/)
+<a href="https://unflatvr.com/dev/endynamoo/"><img src="assets/unflatvr-badge.png" width="282" height="46" alt="UnflatVR Developer: endynamoo"></a>
 
 <p>
   <a href="https://github.com/endynamoo/rubiconvr"><img src="https://raw.githubusercontent.com/endynamoo/rubiconvr/main/assets/illegal-entry-boss.gif" width="49%" alt="Coral Eyes: seen from your AC's own head, a flying boss comes in firing, and the green sword sweeps across it"></a>
