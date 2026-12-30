@@ -4,6 +4,8 @@
 
 **🟢 Available for contract work:** whole projects directed end to end with frontier AI, VR, AI agents and desktop apps. [Get in touch](#work-with-me).
 
+[![UnflatVR Developer: endynamoo](https://unflatvr.com/badge/dev/endynamoo.svg)](https://unflatvr.com/dev/endynamoo/)
+
 <p>
   <a href="https://github.com/endynamoo/rubiconvr"><img src="https://raw.githubusercontent.com/endynamoo/rubiconvr/main/assets/illegal-entry-boss.gif" width="49%" alt="Coral Eyes: seen from your AC's own head, a flying boss comes in firing, and the green sword sweeps across it"></a>
   <a href="https://github.com/endynamoo/tsushimavr"><img src="assets/genko.gif" width="49%" alt="Genkō: Fallen Tsushima: on a sunny beach the blades light up, and each stroke of the katana dashes to the next enemy in a flash of light"></a>
