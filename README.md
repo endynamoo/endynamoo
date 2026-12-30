@@ -29,7 +29,7 @@
 **Others about it:** UnflatVR grades the first two VR projects **B** ([Genkō 86](https://unflatvr.com/game/pcvr/tsushimavr-endynamoo/), [Coral Eyes 80](https://unflatvr.com/game/pcvr/rubicon-eyes-endynamoo/)) ·
 [Game Mashups](https://game-mashups.com/blog/rubicon-eyes-ac6-vr-rc1/) · [VR Xtrem](https://www.youtube.com/watch?v=CSdEMPD6a-c)
 
-**Teamwork:** what we make for Tiger Eyes goes back to Project Tiger where it helps the game for everyone. Our first four pull requests, for their Crucible bots, are merged ([#2119](https://github.com/p3n1cillin/project-tiger-source/pull/2119), [#2120](https://github.com/p3n1cillin/project-tiger-source/pull/2120), [#2121](https://github.com/p3n1cillin/project-tiger-source/pull/2121), [#2169](https://github.com/p3n1cillin/project-tiger-source/pull/2169)). Thank you to [p3n1cillin](https://github.com/p3n1cillin) and [everyone who builds it](https://github.com/p3n1cillin/project-tiger-source/graphs/contributors)!
+**Teamwork:** what we make for Tiger Eyes goes back to Project Tiger where it helps the game for everyone. 68 of our pull requests are merged there ([see them all](https://github.com/p3n1cillin/project-tiger-source/pulls?q=is%3Apr+is%3Amerged+author%3Aendynamoo)). Thank you to [p3n1cillin](https://github.com/p3n1cillin) and [everyone who builds it](https://github.com/p3n1cillin/project-tiger-source/graphs/contributors)!
 
 ## Work with me
 
